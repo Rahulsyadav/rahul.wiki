@@ -1,0 +1,4 @@
+Welcome to the rahul wiki!
+hello=new day format (mm/dd/yyyy);
+tell your schedule of today;
+exit;
